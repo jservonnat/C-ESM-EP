@@ -166,7 +166,7 @@ calias("IGCM_OUT", 'va', 'vitv', filenameVar='histmth')
 calias("IGCM_OUT", 'ta', 'temp', filenameVar='histmth')
 calias("IGCM_OUT", 'hur', 'rhum', filenameVar='histmth')
 calias("IGCM_OUT", 'zg', 'geoph', filenameVar='histmth')
-#calias("IGCM_OUT", 'hus', filenameVar='histmth')
+calias("IGCM_OUT", 'hus', 'ovap', filenameVar='histmth')
 
 # ---------------------------------------------------------------------------------------- #
 # -- END                                                                                -- #
