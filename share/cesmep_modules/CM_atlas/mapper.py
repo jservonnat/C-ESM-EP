@@ -121,8 +121,8 @@ def build_mapper_page(models, variables_setup, case_toggles, seasons,
         if name is not None : rep += f"let {name} = "
         rep += begin
         if crlf : rep += "\n"
-        already_added = []
         for el in liste :
+            already_added = []
             quote = '"'
             if crlf : rep += "  "
             if dico :
