@@ -24,7 +24,6 @@ fi
 locations="
     senesis@irene-fr.ccc.cea.fr:/ccc/cont003/home/igcmg/igcmg/Tools/cesmep
     upe47jz@jean-zay.idris.fr:/gpfswork/rech/psl/commun/Tools/cesmep
-    ssenesi@spirit2.ipsl.fr:/net/nfs/tools/Users/SU/jservon/cesmep_installs/$version
     ssenesi@obelix:/home/orchideeshare/igcmg/Tools/cesmep/$version
     "
 
