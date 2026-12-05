@@ -82,6 +82,9 @@ if [[ -d "/data" && -d "/thredds/ipsl" && ! -d "/scratch/globc"  ]] ; then
 	module load $emodule || exit
 	# If one wants to use an alternate CLiMAF version
 	#export PYTHONPATH=~/climaf_installs/climaf_running:$PYTHONPATH
+	# IN order to avoid conclicts between glibc versions ;
+	export LC_ALL=C
+	export LC_TIME=C
     else
 	echo "C-ESM-EP is not maintained on system $(uname -n)"
 	exit 1
