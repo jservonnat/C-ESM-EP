@@ -175,6 +175,7 @@ allcomponents = ['MainTimeSeries',
                  'Essentials_CM6011_CM6012',
                  'Monsoons',
                  'ORCHIDEE_DR_CMIP6',
+                 'PolarSeas',
                  ]
 
 # -- Component that runs the PCMDI Metrics Package (specific job script)
